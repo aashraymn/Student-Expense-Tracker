@@ -40,7 +40,7 @@ def total_expenses():
 
 def main():
     while True:
-        print("\n===== STUDENT EXPENSE TRACKER =====")
+        print("\n===== STUDENT EXPENSE TRACKER - BUDGET EDITION =====")
         print("1. Add Expense")
         print("2. View Expenses")
         print("3. Calculate Total")
